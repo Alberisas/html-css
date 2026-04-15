@@ -1,0 +1,67 @@
+@charset "utf-8" ;
+
+body {
+       background-color: aqua;
+       color: chartreuse;
+       font: italic bolder 1em 'Times New Roman', Times, serif ;
+}
+
+
+h1#index-h1 {
+              color: magenta;
+              font-size: 2em;
+}
+.index-h2 {
+             color: blue;
+             }
+             
+      .index-h3       {
+                          color: blueviolet;
+             }
+             
+             p{
+                  text-align: justify ;
+                  text-indent: 30px ;
+             }
+ .div-1 {
+        display: inline-block ;
+        border: 1em groove red ;
+        background-color: pink;
+        font: italic bolder 2em 'cursiva' ;
+        height: 200px ;
+        width: 200px ;
+ }
+ 
+ .div-2:hover {
+             color: blue ;
+ }
+  .div-2 > p {
+             display: none ;
+  }
+  
+  .div-2:hover > p {
+                       display: block ;
+                       color: black ;
+                       background-color: yellow ;
+       
+  }
+  a {
+       color: blue ;
+       text-align: right;
+       text-decoration: none;
+  }
+a:visited {
+             color: red;
+}
+
+a:hover {
+            color: yellow ;
+            text-decoration: underline ; 
+}
+a::after{
+       
+       
+}
+a::before{
+       
+}

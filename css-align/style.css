@@ -1,0 +1,25 @@
+@charset "utf-8" ;
+
+body {
+         background-color: rgb(205, 225, 203);
+        font-style: oblique;
+        font-weight:lighter ;
+        font-size: 1em ;
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: left;
+        
+}
+h1 {
+        color:antiquewhite;
+        text-align: right
+        
+    }
+ h1#principal{
+                 background-color:black;
+                 colorg:red;
+                 text-align:center ;
+    }
+    p {
+        text-align: justify;
+        text-indent: 30px;
+}
